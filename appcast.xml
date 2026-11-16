@@ -5,6 +5,20 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Litigation Kiosk 1.12</title>
+      <pubDate>Mon, 16 Nov 2026 11:38:52 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>- Year on Year tab: this year against last, month by month, for revenue, orders, new business, renewals, add-ons and each seller
+- Sales, Sales Team, Renewals and Executive tabs for the sales team and directors, with tap-through to the orders behind each figure
+- Users on their own page with per-user tabs and a landing tab; Mail is a per-user tab too
+- Kiosk starts locked and relocks to the PIN pad; wrong PINs cool off with doubling waits; minimum PIN length; web login follows the same rules
+- Header defaults to Lawgistics with a new scales-of-justice icon
+- Email bodies keep their paragraphs and drop the Mimecast hidden copy</pre>]]></description>
+      <enclosure url="https://github.com/ijasonwhite/litigation-kiosk-updates/releases/download/v1.12/LitigationKiosk-1.12.apk" sparkle:sha256="e09a04c1442a75b49806a831d230a30650e2093c83386bc1b5e6efff57023ea9" length="12919896" type="application/vnd.android.package-archive"/>
+    </item>
+    <item>
       <title>Litigation Kiosk 1.11</title>
       <pubDate>Thu, 05 Nov 2026 17:25:17 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
