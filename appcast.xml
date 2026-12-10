@@ -5,6 +5,18 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Litigation Kiosk 1.13</title>
+      <pubDate>Thu, 10 Dec 2026 00:21:13 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>- Routing tab: works out which litigator each email is for (the Legal Case owner) and which court admin&#x27;s mailbox folder it would have gone to, from a litigator to admin and folder map with Dynamics user and mailbox folder dropdowns
+- Shown only: nothing is moved, the kiosk still never writes to the mailbox or the CRM
+- Routing line on every email row and detail, seven day counts, unmapped case owners and the latest decisions on the tab and at /board/routing
+- Access controlled per user like the other tabs; off by default</pre>]]></description>
+      <enclosure url="https://github.com/ijasonwhite/litigation-kiosk-updates/releases/download/v1.13/LitigationKiosk-1.13.apk" sparkle:sha256="8e11abf6e82c53558ade38071c8ef9d3cf507a9f5dd1fbfb6408afde533bb8a5" length="12969048" type="application/vnd.android.package-archive"/>
+    </item>
+    <item>
       <title>Litigation Kiosk 1.12</title>
       <pubDate>Mon, 16 Nov 2026 11:38:52 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
